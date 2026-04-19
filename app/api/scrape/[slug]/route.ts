@@ -1,7 +1,7 @@
 import { db } from "@/lib/db";
 import { topics } from "@/lib/db/schema";
 import { runScrapeForTopic } from "@/lib/scrape";
-import { timingSafeEqual } from "@/middleware";
+import { timingSafeEqual } from "@/proxy";
 import { eq } from "drizzle-orm";
 
 export async function GET(
