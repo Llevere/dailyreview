@@ -1,0 +1,17 @@
+.pill {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: 2px 7px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  background-color: var(--bg-surface);
+  color: var(--text-placeholder);
+  border: 1px solid var(--border-strong);
+}
+
+.pillFull {
+  background-color: var(--accent-teal-bg);
+  color: var(--accent-teal);
+  border-color: var(--accent-teal-border);
+}
